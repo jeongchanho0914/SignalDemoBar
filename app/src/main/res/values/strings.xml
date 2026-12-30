@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">신호바 설정</string>
+    <string name="tile_label">신호바 데모</string>
+    <string name="accessibility_service_description">상단바 신호 아이콘 영역에 설정한 안테나(5G/LTE 풀안테나 등)를 표시합니다.</string>
+</resources>
